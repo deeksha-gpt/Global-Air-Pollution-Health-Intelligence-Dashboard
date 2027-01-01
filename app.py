@@ -113,7 +113,11 @@ with right:
     st.subheader("🗺️ Interactive Global Pollution Map")
     st.markdown("##### 🌐 Hover over countries to explore pollution & health data")
 
-    m = folium.Map(location=[20, 0], zoom_start=2, tiles="cartodbpositron")
+    m = folium.Map(
+    location=[20, 0],
+    zoom_start=2,
+    tiles="OpenStreetMap"
+)
 
     m.fit_bounds([[ -60, -180 ], [ 85, 180 ]])
 
